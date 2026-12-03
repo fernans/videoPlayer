@@ -1,0 +1,28 @@
+# --- OS / editor junk ---
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.log
+*.tmp
+
+# --- Flash / SWF Studio debug artifacts ---
+*.exe-up.txt
+
+# --- Video sources absent from this working copy (not shipped) ---
+/video.avi
+/video1C.avi
+
+# --- Discarded / reference copies (none currently present) ---
+Copia de */
+Backup_old/
+
+# --- Defensive: never commit credentials or signing material ---
+.env
+*.env
+credentials*
+*.pem
+*.p12
+*.pfx
+*.key
+*.mobileprovision
+.git-credentials
