@@ -1,0 +1,27 @@
+﻿<general title="test" x="0" y="0" w="576" h="120" avanzar="2" retroceder="1" visible="true" timeout="1" server="localhost" >
+	<image url="fondo1.jpg" x="50" y="50" w="50" h="50" tecla="A" />
+	<image url="fondo2.jpg" w="384" h="240" tecla="F" />
+	<image url="fondo1.jpg" x="50" y="50" w="150" h="150" />
+	<image url="fondo2.jpg" w="484" h="340" />
+	<image url="juego2C.swf" w="384" h="240" />
+	<!-- <exec url="XXX-XXX-XXX (external path)" cmd="vlc.exe" params="--fullscreen --mouse-hide-timeout=1 --play-and-exit video.avi" /> -->
+	<video url="video1C.avi" tecla="B" callback="." volumen="100" />
+	<image url="fondo2.jpg" tecla="C" />
+	<hide tecla="D" />
+	<image url="fondo3.jpg" tecla="E" />
+	<!-- 
+		image : muestra una imagen (puede distorsionarse)
+			url=ruta de la imagen
+			[x,y,w,h] = posicion y tamaño a mostrarse (opcional)
+			[tecla] = tecla de acceso directo (opcional)
+		video : muestra un video (pueden aparecer bordes - no se distorsiona)
+			url=ruta del video (mostrado con WindowsMediaPlayer)
+			[x,y,w,h] = posicion y tamaño a mostrarse (opcional)
+			[tecla] = tecla de acceso directo (opcional)
+			[next="false"] = al terminar el video que hacer:
+				next=false: el VideoPlayer pasa a invisible
+				next=true:  el VideoPlayer avanza al siguiente elemento
+		hide : pasa el VideoPlayer a invisible
+			[tecla] = tecla de acceso directo
+	-->
+</general>

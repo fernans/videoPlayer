@@ -1,0 +1,1 @@
+--fullscreen --mouse-hide-timeout=1 --play-and-stop
